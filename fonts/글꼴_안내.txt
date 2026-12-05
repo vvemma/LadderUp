@@ -1,0 +1,4 @@
+NotoSansKR.ttf  —  Noto Sans KR (Google / Adobe)
+라이선스: SIL Open Font License 1.1 (무료, 함께 배포 가능)
+https://openfontlicense.org
+index.html 이 이 파일을 "LadderSans" 라는 이름으로 불러 씁니다. 파일 이름을 바꾸지 마세요.
